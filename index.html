@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cool Responsive Portfolio Website Design</title>
+
+    <!-- swiper css -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+
+    <!-- box icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- header design -->
+    <header class="header">
+        <a href="#" class="logo">My Portfolio.</a>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="bx bx-moon" id="darkMode-icon"></div>
+
+        <div class="bx bx-menu" id="menu-icon"></div>
+    </header>
+
+    <!-- home section design -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, I am</h3>
+            <h1>Naveen Kumar</h1>
+            <p>
+                I am an aspiring Full Stack Developer passionate about building scalable web applications.
+                I specialize in MERN stack, Python, and Cloud technologies.
+            </p>
+            <p>As a fresher, I am eager to apply my skills in React, Node.js, and AWS to solve real-world problems.</p>
+
+            <div class="social-media">
+                <a href="https://www.facebook.com/share/17fXCDBmGK/"><i class='bx bxl-facebook'></i></a>
+                <a href="https://www.instagram.com/naveenkumar_2403?igsh=MWxkZ25nZjRsNml4Nw=="><i
+                        class='bx bxl-instagram-alt'></i></a>
+                <a href="www.linkedin.com/in/naveen-kumare980"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://github.com/Naveen-856"><i class='bx bxl-github'></i></a>
+            </div>
+
+            <a href="Naveen-Kumar-Resume.pdf" class="btn" download aria-label="Download CV - Naveen Kumar">Download CV</a>
+        </div>
+
+        <div class="profession-container">
+            <div class="profession-box">
+                <div class="profession" style="--i:0;">
+                    <i class='bx bx-code-alt'></i>
+                    <h3>MERN Developer</h3>
+                </div>
+                <div class="profession" style="--i:1;">
+                    <i class='bx bxl-python'></i>
+                    <h3>Python Dev</h3>
+                </div>
+                <div class="profession" style="--i:2;">
+                    <i class='bx bxl-aws'></i>
+                    <h3>Cloud Practitioner</h3>
+                </div>
+                <div class="profession" style="--i:3;">
+                    <i class='bx bxs-data'></i>
+                    <h3>SQL Specialist</h3>
+                </div>
+
+                <div class="circle"></div>
+            </div>
+
+            <div class="overlay"></div>
+        </div>
+
+        <div class="home-img">
+            <img src="images/home.png" alt="">
+        </div>
+    </section>
+
+    <!-- about section design -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="images/about.png" alt="">
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>
+                Hi there! I'm Naveen,
+                a passionate recent graduate ready to kickstart my career in software development.
+            </h3>
+            <p>
+                I have a strong technical background in the MERN stack (MongoDB, Express, React, Node.js),
+                Python programming, and SQL databases. I am also familiar with Next.js for server-side rendering
+                and AWS for cloud deployment.
+            </p>
+            <p>
+                I am a quick learner, problem solver, and enthusiastic about new technologies.
+                I am looking for opportunities to contribute to exciting projects and grow as a developer.
+            </p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+    </section>
+
+    <!-- skills section design -->
+    <section class="services" id="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="services-container">
+            <div class="services-box">
+                <i class='bx bx-code-alt'></i>
+                <h3>Frontend Development</h3>
+                <p>HTML, CSS, JavaScript, React.js, Next.js, Tailwind CSS</p>
+            </div>
+            <div class="services-box">
+                <i class='bx bx-server'></i>
+                <h3>Backend Development</h3>
+                <p>Node.js, Express.js, Python, REST APIs</p>
+            </div>
+            <div class="services-box">
+                <i class='bx bxs-data'></i>
+                <h3>Database & Cloud</h3>
+                <p>MongoDB, SQL (MySQL/PostgreSQL), AWS CCP Knowledge</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- portfolio section design -->
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading">My <span>Projects</span></h2>
+
+        <div class="portfolio-container">
+            <div class="portfolio-box">
+                <img src="images/portfolio1.jpg" alt="">
+
+                <div class="portfolio-layer">
+                    <h4>Skillvize</h4>
+                    <p>Skillvize is an AI-powered career acceleration platform designed to help users bridge the gap
+                        between their current skills and their dream job. It analyzes resumes against job descriptions
+                        and generates personalized learning roadmaps.</p>
+                    <a href="https://github.com/Naveen-856/skillvize-pro" target="_blank"><i
+                            class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+            <div class="portfolio-box">
+                <img src="images/portfolio2.jpg" alt="">
+
+                <div class="portfolio-layer">
+                    <h4>PixelMart</h4>
+                    <p>PixelMart — a full-stack digital products marketplace similar to Gumroad. Users can browse, buy,
+                        and instantly download digital goods like ebooks, templates, music, UI kits, and wallpapers.
+                        Sellers subscribe to upload products</p>
+                    <a href="https://pixelmart-bluecave.netlify.app/"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+            <div class="portfolio-box">
+                <img src="images/portfolio3.jpg" alt="">
+
+                <div class="portfolio-layer">
+                    <h4>Audio Transcriber</h4>
+                    <p>Audio Transcriber is a web application that allows users to transcribe audio files into text. It
+                        uses advanced AI technology to convert spoken language into written text, making it easier for
+                        users to access and analyze their audio data.</p>
+                    <a href="https://teal-lolly-371105.netlify.app/"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- contact section design -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me!</span></h2>
+
+        <form action="#" id="contactForm">
+            <div class="input-box">
+                <input type="text" id="fullName" placeholder="Full Name">
+                <input type="email" id="emailAddress" placeholder="Email Address">
+            </div>
+            <div class="input-box">
+                <input type="number" id="mobileNumber" placeholder="Mobile Number">
+                <input type="text" id="emailSubject" placeholder="Email Subject">
+            </div>
+            <textarea name="" id="emailMessage" cols="30" rows="10" placeholder="Your Message"></textarea>
+            <input type="submit" value="Send Message" class="btn">
+        </form>
+    </section>
+
+    <!-- scroll reveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- swiper js -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+
+    <!-- custom js -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
